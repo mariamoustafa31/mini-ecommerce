@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "role": "Admin",
+    "message": "This platform has completely improved my workflow. Highly recommended!"
+  },
+  {
+    "id": 2,
+    "name": "Sarah Ahmed",
+    "role": "User",
+    "message": "Amazing user experience and clean interface. I enjoy using it every day."
+  },
+  {
+    "id": 3,
+    "name": "Mark Lee",
+    "role": "Moderator",
+    "message": "The customer support team is incredibly responsive and helpful. Great job!"
+  }
+
+]

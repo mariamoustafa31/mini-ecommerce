@@ -1,0 +1,5 @@
+export { default as AboutIntro} from "./components/AboutIntro"
+export { default as OurMission} from "./components/OurMission"
+export { default as QualitySection} from "./components/QualitySection"
+export { default as WhoWeAre} from "./components/WhoWeAre"
+export { default as AboutUs}  from "./AboutUs"
